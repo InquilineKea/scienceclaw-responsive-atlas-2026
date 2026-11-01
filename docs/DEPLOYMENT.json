@@ -1,0 +1,814 @@
+{
+  "source_repository": "https://github.com/InquilineKea/scienceclaw-hackathon-2026",
+  "source_snapshot": "82b494533ea523f57b5c7dcbf1b986f3a5e58b99",
+  "reason": "Independent static mirror while original Pages backend lease is stuck",
+  "link_only_rewrites": [
+    "evidence-atlas/app.js"
+  ],
+  "files": {
+    "DENSITY_METHODS.md": {
+      "bytes": 4871,
+      "sha256": "c64859609c4dca8481daa89305ebf299c6d2905ffee91774565bd0e27fa612b3"
+    },
+    "aging-ui.js": {
+      "bytes": 22275,
+      "sha256": "af682e5f30833d772b339663dfd8fe7db876fbadeb3cf88ae7e2d65c98d947a9"
+    },
+    "DIRECTIONAL_METHODS.md": {
+      "bytes": 5849,
+      "sha256": "6f7139912438dc881ddbd1d3f0310ec96bef355bc415d43980e276f81793261b"
+    },
+    "index.html": {
+      "bytes": 17066,
+      "sha256": "991d5f7ceee0c7baaa5a0b889b459b5b8029b674ab82ec3b16bc2b6349f91582"
+    },
+    "aging-worker.js": {
+      "bytes": 971,
+      "sha256": "d77db31c47235b9a60688d062f79b962f01298e72d4f4f76a73a9704a8882c00"
+    },
+    "topology-aging.html": {
+      "bytes": 6870,
+      "sha256": "65ad5bce854e11f3c9d07f352bdc042739369710b4b2e075b78f58f287631ffe"
+    },
+    "load-guide.js": {
+      "bytes": 7232,
+      "sha256": "c2a9d7004af7bc637e9c1e34d8ae85f8b1107f2744227eab7876af80d1228dd0"
+    },
+    "EVIDENCE.md": {
+      "bytes": 5196,
+      "sha256": "c5690ab4a8eb5a35144ee566b815bce97f6063671026e055cf9a38fce460ab04"
+    },
+    "spatial-camera.js": {
+      "bytes": 14518,
+      "sha256": "ef79bad519b697cbd0ba0533044cc54b2d2fc68981d7b84b5af69887cb0375fc"
+    },
+    "worker.js": {
+      "bytes": 377,
+      "sha256": "ef52741bd0c2b9b05a689351bceeff107c64a8b57b4bb561881a2854d2a4fcbe"
+    },
+    "topology-aging.js": {
+      "bytes": 3537,
+      "sha256": "c28e5858b9e0e6288471fe43f76903ed46de246bbb0716f732cbbfddb57077aa"
+    },
+    "ORIGINAL-DEPLOYMENT.json": {
+      "bytes": 27153,
+      "sha256": "9b66d57de8578c4d4a6ee48e71bbb3b182901b1632cee4d210a701d8a63614fc"
+    },
+    "spatial-camera.css": {
+      "bytes": 1991,
+      "sha256": "0c972fa32acdecccb2b120af90a18ec46a6c25e6c31beef0d17b5a20bdc1818e"
+    },
+    "density-ui.js": {
+      "bytes": 8093,
+      "sha256": "e3b5239017e101fd27575ccf2d8cfcc671e930390a5f158733a9fd104bf5a276"
+    },
+    "topology-aging.css": {
+      "bytes": 1830,
+      "sha256": "e53d4f2f8bd82b7cfd08c21aba40075b894e655043dbd64822e55627db4aca1b"
+    },
+    "density.css": {
+      "bytes": 1197,
+      "sha256": "46930ef55c040e63b24d830623f54189f5391fc3942cd8e0489c27b33f050700"
+    },
+    "species.css": {
+      "bytes": 659,
+      "sha256": "1834840657960e9986043c91b321d2337e661d9c8801f7fe194a80f13ff7ba1a"
+    },
+    ".nojekyll": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "METHODS.md": {
+      "bytes": 15339,
+      "sha256": "251d42379560c767c2958091dc8d7e1bd1c3e5ef5db6bd4a5d1c79527c761ff7"
+    },
+    "AGING_METHODS.md": {
+      "bytes": 8224,
+      "sha256": "c494fb21eb040dfb74809718001252a285fc88848825e8bdef1fd7bf41e1623b"
+    },
+    "aging.js": {
+      "bytes": 6862,
+      "sha256": "3374c2588c15e1c488b1d6fb586f2d8b5f6ef28fc2e9d8a5868b348233b74ae8"
+    },
+    "aging.css": {
+      "bytes": 1305,
+      "sha256": "f9fe5df08e8fe4078cb06a250e78c60f41b69e343ad920ff0892b0fa89477671"
+    },
+    "style.css": {
+      "bytes": 13374,
+      "sha256": "7a934411db6e996e36a37c0acd528ed4bd750ffa8080c2a85e6b4d5780dadd5e"
+    },
+    "directional-worker.js": {
+      "bytes": 354,
+      "sha256": "b01e187501ae2c673943b600fc6e4e93092ae06bf996ce8c57c4c76ad65a7da7"
+    },
+    "TOPOLOGY_AGING_FIGURE.md": {
+      "bytes": 3089,
+      "sha256": "213a9a1e240147dcd7ff563951da7b5cc10d154450c70836c4cdfbffc856046e"
+    },
+    "aging.html": {
+      "bytes": 13373,
+      "sha256": "e8d4b58888414e9209709816aab013ead2dfced0f3e5a43f10da267a652faae7"
+    },
+    "directional-ui.js": {
+      "bytes": 14556,
+      "sha256": "4b6e31d3219cc8993609057a7782b05da52cc5c79aac7a1a8e4732692ae11d7b"
+    },
+    "directional.js": {
+      "bytes": 3224,
+      "sha256": "28ff680deb0c053bb472864c589a65dc6c6bbf4c36e247a82569034dd32c30ee"
+    },
+    "model.js": {
+      "bytes": 18846,
+      "sha256": "f0a5034f44aa7065c779f6e20209cd95ee13c7a3ffe6f3e40ae08172a7a489c1"
+    },
+    "SPECIES_METHODS.md": {
+      "bytes": 6596,
+      "sha256": "994128bd5c4deb3c67a31b151014548869cfcfefc6a8534acdfbcd9f66d3820b"
+    },
+    "topology-figure.js": {
+      "bytes": 6849,
+      "sha256": "d0f798571044bff2144d73d76e15642185143ceb1b7a0e845e72db9c18f379d5"
+    },
+    "species-ui.js": {
+      "bytes": 3660,
+      "sha256": "fc624a2065d06d5c7b992653f3d79165e72dc34172f432535b714613e6a6406d"
+    },
+    "species.html": {
+      "bytes": 6686,
+      "sha256": "afbbe52a5750d9b7827448ed1d196da1d519ff35d0a1c4c7d4983e9bdc23e3ac"
+    },
+    "app.js": {
+      "bytes": 25681,
+      "sha256": "c2671d381d545199fe325b3b51281762a5d97dabc0446eac11e39efb41a86d79"
+    },
+    "bovine-3d/index.html": {
+      "bytes": 16115,
+      "sha256": "3e2345ea7551e9c21ab0cde291433e9017bcef558ef4da943c2b51ab8c3133f4"
+    },
+    "bovine-3d/page.js": {
+      "bytes": 11221,
+      "sha256": "1e43a73d42cbe2c066085b3d5155542512f27288405fa276f2793d8bfdf52b1c"
+    },
+    "bovine-3d/stiffness-summary.svg": {
+      "bytes": 6521,
+      "sha256": "d1592d3c030c0c8482c592ec88aa1c243e0999d129d525c2ccb87a95955b8219"
+    },
+    "bovine-3d/stiffness-summary.jpg": {
+      "bytes": 88713,
+      "sha256": "16e8159feabada58853b732fcc15f4581ac6f72c681e6f3302958bbe5dcdebae"
+    },
+    "bovine-3d/bovine-3d-results.zip": {
+      "bytes": 28095424,
+      "sha256": "55c493bf1d271e47632be6fffb580f48b1920e1b0a726ac506fff58a0931036a"
+    },
+    "bovine-3d/README.md": {
+      "bytes": 435,
+      "sha256": "2f192bba6fb6c736a4d407c50c0fd9bf79d88af41e20c21a3db37914c206dd8e"
+    },
+    "bovine-3d/force-damage-3d.gif": {
+      "bytes": 1532349,
+      "sha256": "9e5a172ca9b9842a42d78a5b767d5e2b95ca5112c05feca1d311e6390df32dc2"
+    },
+    "bovine-3d/bovine-calibration.svg": {
+      "bytes": 47317,
+      "sha256": "384a34f3b711f6fd1d4113b8a9985a88e8e5878345ed404e0dd9f59d5f815d14"
+    },
+    "bovine-3d/mechanics-summary.jpg": {
+      "bytes": 111635,
+      "sha256": "be9686dab6b8340f866d07d4d96e1ce120e9ff18631a64629d02427c083b0bd2"
+    },
+    "bovine-3d/mechanics-summary.svg": {
+      "bytes": 14598,
+      "sha256": "36f21300c6a16004b231987db9fa5bc0749e88e78749a2e70ba713a052f69cc3"
+    },
+    "bovine-3d/report-data.json": {
+      "bytes": 14031760,
+      "sha256": "4a380fa8b7fea9ff8eb822ac42e4a29106bc0ed03e218757dc88a7e219c69b36"
+    },
+    "bovine-3d/bovine-calibration.jpg": {
+      "bytes": 76668,
+      "sha256": "fd87e62b01e7a783db5554d71b94030840ea3090ebc05338e11ceb0ffee82b02"
+    },
+    "evidence-atlas/animation-worker.js": {
+      "bytes": 3277,
+      "sha256": "52591d01871fcb8e980a35a0ca34bbcabfd4b0c51aa5719ae532dc9e169b39cf"
+    },
+    "evidence-atlas/index.html": {
+      "bytes": 28930,
+      "sha256": "e0253649f85a5053fd02f71aca331199d13ce21093091c22a9e6894719554b94"
+    },
+    "evidence-atlas/WEB-MANIFEST.json": {
+      "bytes": 4318,
+      "sha256": "ba478a8b9ed395c3e7498463f0f4ffce665a47d65ba058b97bc5828bedd3b269"
+    },
+    "evidence-atlas/comparisons.css": {
+      "bytes": 4213,
+      "sha256": "b67bbf24a1e9865dea0261292e2515373602e322a806c3f5db79ba4d44c1f385"
+    },
+    "evidence-atlas/DATA-PROVENANCE.json": {
+      "bytes": 1072,
+      "sha256": "56154722b12d2d3b9cacdb752fe9a71440023702a42f5a77e916e0e8ace965e5"
+    },
+    "evidence-atlas/INTEGRATION-METHODS.md": {
+      "bytes": 7516,
+      "sha256": "66372c98dcac4c7457ec3bacab5711bdf8d004b0656b2535695a4e56e3d7a0c6"
+    },
+    "evidence-atlas/render.js": {
+      "bytes": 10586,
+      "sha256": "ecb71d71a6a5228b1518e85a99db5cef1067b980eb475520a13d74ead2e79113"
+    },
+    "evidence-atlas/comparisons.js": {
+      "bytes": 13048,
+      "sha256": "f6868c3a0a8682c80cd8a6d5eaa9332092b84e93a90b4e5378c055f414c5f87c"
+    },
+    "evidence-atlas/microrheology.json": {
+      "bytes": 2991273,
+      "sha256": "58f4733072ab3776d9e93753aabf3ab57d77ebf31825bd7572cb6428c86465f4"
+    },
+    "evidence-atlas/crosslink-replay.json": {
+      "bytes": 5411081,
+      "sha256": "464de1608cc7030548d794cca870fbe49ff738289578b0db1e62dcc22d05c2a9"
+    },
+    "evidence-atlas/evidence-atlas.zip": {
+      "bytes": 3597463,
+      "sha256": "b09b3585c589edea6e2d74e6254684b2a41383c400bc25e96038719c7e52d418"
+    },
+    "evidence-atlas/network-scenes.js": {
+      "bytes": 52334,
+      "sha256": "407ac085d40b78eb184fa5358870f4d5fd8d8a2e436318b30f12ee0254fb0594"
+    },
+    "evidence-atlas/data.json": {
+      "bytes": 1164462,
+      "sha256": "ac0bb60b76b9b9f707278a6d7950c5d326cfc5c57ba95ccd003936c979ede56f"
+    },
+    "evidence-atlas/comparison-plots.js": {
+      "bytes": 4074,
+      "sha256": "6ae97c071829d31226dc1f43cbe2a843e041dc1b845bea6f6d4e02940210ba2b"
+    },
+    "evidence-atlas/METHODS.md": {
+      "bytes": 13175,
+      "sha256": "ceb7408c756157ceeb7df34d83c6a7c1e1e5005e25953db180a90293b18a627e"
+    },
+    "evidence-atlas/style.css": {
+      "bytes": 17129,
+      "sha256": "d36dfb4d7a07c66d6cc5a8ad65b5531012e053aa9a6a63b225737aecbba68edf"
+    },
+    "evidence-atlas/ANIMATION-METHODS.md": {
+      "bytes": 6474,
+      "sha256": "578ddf59e60e447e259a42bab03dd3e4a81e66e622da74fca1dd00f20fc071d8"
+    },
+    "evidence-atlas/crosslinks.json": {
+      "bytes": 4435043,
+      "sha256": "fc45cee021e9e788f58e7b40b030460b89c95bb733ea6dc20504e68f960389fe"
+    },
+    "evidence-atlas/micro-fields.json": {
+      "bytes": 850147,
+      "sha256": "6751bbe064223866cca88c753795c6f1271b3f812fcc58d924dfd59ff817fe00"
+    },
+    "evidence-atlas/COMPARISON-PROVENANCE.json": {
+      "bytes": 2888,
+      "sha256": "c4e3860075b9ca6dbf4475bb36949201deb2cdf9ccf6722ece50f145c6c39168"
+    },
+    "evidence-atlas/app.js": {
+      "bytes": 19283,
+      "sha256": "3fa7c2786dbe529120af3b1a49dc821f8f39b0b449fcceab56ea763879db0890"
+    },
+    "evidence-atlas/solver/micro.js": {
+      "bytes": 4796,
+      "sha256": "19712cdfa5bf20a7367ce874d8b5be0391de801192ce638c752b78afd9feab3c"
+    },
+    "evidence-atlas/solver/aging.js": {
+      "bytes": 6862,
+      "sha256": "3374c2588c15e1c488b1d6fb586f2d8b5f6ef28fc2e9d8a5868b348233b74ae8"
+    },
+    "evidence-atlas/solver/directional.js": {
+      "bytes": 3224,
+      "sha256": "28ff680deb0c053bb472864c589a65dc6c6bbf4c36e247a82569034dd32c30ee"
+    },
+    "evidence-atlas/solver/model.js": {
+      "bytes": 18846,
+      "sha256": "f0a5034f44aa7065c779f6e20209cd95ee13c7a3ffe6f3e40ae08172a7a489c1"
+    },
+    "controlled-networks-20261101/event-shear-distributed.gif": {
+      "bytes": 3727681,
+      "sha256": "3e2eb24ea00c4b69744a9938f10b474ba7bcaabd7c3a733db83efafb78fc977b"
+    },
+    "controlled-networks-20261101/event-tension-intact.gif": {
+      "bytes": 3727681,
+      "sha256": "1211987c5f3f5612f1c3121195d89a9c6875dcb821874da61d54aaec0021c566"
+    },
+    "controlled-networks-20261101/event-shear-intact.gif": {
+      "bytes": 3727681,
+      "sha256": "10e6bdfa19f8a50b6236070de2751645b5b46cf6e99a04eb05f7db40625d9984"
+    },
+    "controlled-networks-20261101/event-tension-distributed-still.png": {
+      "bytes": 20177,
+      "sha256": "351923dc28f272d5a07c2c21b71dd1314eaeafdaecf4faa57cfb603dca43c8cf"
+    },
+    "controlled-networks-20261101/event-network-work-tension.svg": {
+      "bytes": 3237,
+      "sha256": "8250694e1a5af9283aa9fef2b90daf1851a232b509727e646f6362939f3d7108"
+    },
+    "controlled-networks-20261101/index.html": {
+      "bytes": 4216,
+      "sha256": "fa9046f682a526a58146f46a5f9a4ed8a60b5125d05675eeaba15b9735b28e92"
+    },
+    "controlled-networks-20261101/event-tension-clustered-still.png": {
+      "bytes": 19972,
+      "sha256": "6210513565d52e3760483ba0e6d80d6076f5cda3332bf335c224b07945efac32"
+    },
+    "controlled-networks-20261101/fenicsx-heatmap.svg": {
+      "bytes": 2752,
+      "sha256": "ca13a882f5533906554a5e18fc3b6e78c5384afc2f2aed1b1973063bdd29b539"
+    },
+    "controlled-networks-20261101/fenicsx-analysis.json": {
+      "bytes": 1394,
+      "sha256": "15c28352fa486bf9075fcec36e56c086fb59f7d4159373266ab6a6d064648ad2"
+    },
+    "controlled-networks-20261101/fenicsx-acceptance.jpg": {
+      "bytes": 57035,
+      "sha256": "c4647bc7a8fa0085b085f84cfc654c127fec2dae29757dd717c520fd6eff625f"
+    },
+    "controlled-networks-20261101/fenicsx-METHODS.md": {
+      "bytes": 6674,
+      "sha256": "50fd35b32f2f4da4f0beaf2923e32ac30f7e7f2d0cb6bb520d09df7c41b7785b"
+    },
+    "controlled-networks-20261101/fenicsx-acceptance.svg": {
+      "bytes": 1949,
+      "sha256": "607eab0ddd68cfb9dd485a4636148c3af9ad96b1803b47a4aacd31faebae94ad"
+    },
+    "controlled-networks-20261101/fenicsx-heatmap.jpg": {
+      "bytes": 49530,
+      "sha256": "01c07b786b45177dcefb432d4d09e1dd07c130812cad20961bb9cbae9eca906e"
+    },
+    "controlled-networks-20261101/event-shear-clustered.gif": {
+      "bytes": 3727681,
+      "sha256": "d8b25a70381102f568899b35b45592a66f3844b56e86808d3b44e4f26b096ff0"
+    },
+    "controlled-networks-20261101/event-tension-distributed.gif": {
+      "bytes": 3727681,
+      "sha256": "070f7b2f6721392d4977a0713c05ac34c541a5e981452b2190f1ad738baf14ee"
+    },
+    "controlled-networks-20261101/fenicsx-comparisons.csv": {
+      "bytes": 211149,
+      "sha256": "811a4688e4758b696ba2ac3c0f06f656d6f9901801872109a5da350a6f82080b"
+    },
+    "controlled-networks-20261101/fenicsx-validation.json": {
+      "bytes": 646,
+      "sha256": "179c78b3176309814638235c419166b2336f65f6a53499a08e527e1c1a9fba89"
+    },
+    "controlled-networks-20261101/event-network-work-tension.jpg": {
+      "bytes": 54684,
+      "sha256": "7000d9559a0d49299e2791a869062472ea6949d2dfb4a37b2102d912e0034706"
+    },
+    "controlled-networks-20261101/event-tension-clustered.gif": {
+      "bytes": 3727681,
+      "sha256": "bd709cf329cc5133a2ae9a3c06e6cec815da3a4b2fc46c13349837933bfdd5c6"
+    },
+    "controlled-networks-20261101/event-network-work-shear.svg": {
+      "bytes": 3224,
+      "sha256": "9eb879bc21cc5423215b4657b9c5993214a5acb951d2b573ab74439306e7571a"
+    },
+    "controlled-networks-20261101/event-tension-intact-still.png": {
+      "bytes": 18327,
+      "sha256": "0ce4cddce78c867ab77537e395cc890278443dabf72d1b1765f7f07b99ce94a9"
+    },
+    "controlled-networks-20261101/fenicsx-damage-scatter.svg": {
+      "bytes": 96195,
+      "sha256": "a93874d2462bdab300a53e80b73a12477cf4dbc880d117f68ee7b0a19b36d72c"
+    },
+    "controlled-networks-20261101/event-shear-clustered-still.png": {
+      "bytes": 18197,
+      "sha256": "b9eea713eada66ccab12b9bd96e1d265859b4f5270f1acb07d9f14a729d99bd5"
+    },
+    "controlled-networks-20261101/event-shear-distributed-still.png": {
+      "bytes": 18525,
+      "sha256": "af265588cc65dd0c87ea67a536e5fb34942afdb46fa7ad676471431fd3a44c50"
+    },
+    "controlled-networks-20261101/event-shear-intact-still.png": {
+      "bytes": 16824,
+      "sha256": "aa37fdc98769f53ec2a714ac18933253a1a1c2cdc224c97e6afce68fb4f2e927"
+    },
+    "controlled-networks-20261101/fenicsx-damage-scatter.jpg": {
+      "bytes": 42687,
+      "sha256": "b3dc99b8be14ae326a8ab692ee0877c632da99f229f4810f5ffdb59cd7fb8d30"
+    },
+    "controlled-networks-20261101/fenicsx-table.html": {
+      "bytes": 396227,
+      "sha256": "7292fb92d3498332c773beb68eb251a789b6493bf817eac9a892916f2f93ad02"
+    },
+    "controlled-networks-20261101/event-network-work-shear.jpg": {
+      "bytes": 55489,
+      "sha256": "d0e0670010537212d014a08b12d74344cdb0421b97a84e98e1ff2743c9971354"
+    },
+    "nonlinear-3d/comparison.svg": {
+      "bytes": 6475,
+      "sha256": "50f470a0de09badd59e810d186a9d36cb38c76dbfeb122e5f70fe6f9ce2e2dbc"
+    },
+    "nonlinear-3d/index.html": {
+      "bytes": 5211,
+      "sha256": "c73d21eee69684022d40470e91592edb67ae4b18aa0105e502a42c3d9ca99852"
+    },
+    "nonlinear-3d/selection.jpg": {
+      "bytes": 101317,
+      "sha256": "2df310f0686355a009acd3afdfb52772ab012033952a70da805a2c7fadd63a0c"
+    },
+    "nonlinear-3d/page.js": {
+      "bytes": 3438,
+      "sha256": "203acf07edd2ab5a8f0fa5febb11f512725670ee43285223fa8447ffdf3e0c83"
+    },
+    "nonlinear-3d/nonlinear-prediction-3d.gif": {
+      "bytes": 1626524,
+      "sha256": "975e5b3b2c88d76808234f1709fe524c87861a5c354ae4f1270e7dfeb3008297"
+    },
+    "nonlinear-3d/REPORT.md": {
+      "bytes": 4596,
+      "sha256": "86f6c2a0bf78680f6470b4b5d3df991a2e9b7bcb8b66e50820585f5d990d204a"
+    },
+    "nonlinear-3d/selection.svg": {
+      "bytes": 3219,
+      "sha256": "6b7c2aafa6b5c56e6b6598f3aec78951842276b8c601a33bb94183111bdb4746"
+    },
+    "nonlinear-3d/results.json": {
+      "bytes": 42809,
+      "sha256": "a39b1db36b423870957c85072f075ea464205ffc8e71fd3b022a96a1964297c9"
+    },
+    "nonlinear-3d/comparison.jpg": {
+      "bytes": 124417,
+      "sha256": "27547f2f0bd5760cc9a6e950e90bd0e23969299e062a4fa0a4e84dca44436023"
+    },
+    "nonlinear-3d/nonlinear-3d-results.zip": {
+      "bytes": 4333153,
+      "sha256": "6da495a872d03d657074e5c71ea8b2620451f5ae5c084f62f8d1dd9504407960"
+    },
+    "nonlinear-3d/fields.json": {
+      "bytes": 6135017,
+      "sha256": "2aebff46d2fdbbf495f999792c6f2cff8ab99c1d54da23bfc3a6f7bedf8f54d9"
+    },
+    "nonlinear-3d/numerical-controls.json": {
+      "bytes": 35173,
+      "sha256": "c354fb0a5ecd651ecdf728f91b481f20de6b0f3e35dfe2d6ef901e942f099b90"
+    },
+    "force-replay/force-redistribution-still.png": {
+      "bytes": 304844,
+      "sha256": "e8f461ade2d807317995054495b8f99d008ac616a8e3f88eeb5bace1fa9d5770"
+    },
+    "force-replay/index.html": {
+      "bytes": 2472,
+      "sha256": "5669a19c4b7d82589cd8cee82deef7633e0fbd1e56ab4a035d1e65348016abe6"
+    },
+    "force-replay/force-redistribution.gif": {
+      "bytes": 3997820,
+      "sha256": "02ed87c975707283cd30bfdd2dcbc5b3a225a87f5b924918305361d93a471e75"
+    },
+    "force-replay/replay-data.js": {
+      "bytes": 5511695,
+      "sha256": "3ce1257a7b164caea3ce6b826562dc92b3f19864169b4581f6340a572c616ff0"
+    },
+    "force-replay/replay.json": {
+      "bytes": 5511669,
+      "sha256": "42e2a28650530d2358796903c1327f49fda53e365fb23dec6c28604a3e5f44e8"
+    },
+    "force-replay/replay-ui.js": {
+      "bytes": 3622,
+      "sha256": "35d015fecb1d76a52dd91ddcba0781bc6b257708b491336e0d8ce4f84d2f4924"
+    },
+    "force-replay/README.md": {
+      "bytes": 2102,
+      "sha256": "88ad98922032f293a2964146150a7c842585937f6d258cbd3fb3acb4c8f01329"
+    },
+    "force-replay/VALIDATION.json": {
+      "bytes": 477,
+      "sha256": "59217177011c00b5206739dc4c32f6a0d765476de0c734ee6bd924f4968abbe0"
+    },
+    "force-robustness/summary.json": {
+      "bytes": 3765,
+      "sha256": "b0c31c2e9192d74fe7c6c5de74a2d999116f8e5e6479e404dd2cd07b727bf6e4"
+    },
+    "force-robustness/comparison.svg": {
+      "bytes": 3220,
+      "sha256": "a0680f8f03e5f0992dde984fbb41a610b9bbb6116c04d5db6b1d2580fc4c2e88"
+    },
+    "force-robustness/index.html": {
+      "bytes": 3740,
+      "sha256": "f8bd321a61e5369b469dc84321f421a66a57b7eeea675ff5008b998b51910c7f"
+    },
+    "force-robustness/checked-results.json": {
+      "bytes": 313589,
+      "sha256": "b015e61c8f4ee1769fa04bac0dd5c311713beb16e3ca2c53159242c6c13d3676"
+    },
+    "force-robustness/METHODS.md": {
+      "bytes": 3327,
+      "sha256": "3481aabac5a16d918d5630ef6f33f81f31ee9abe3ab0c09d5e440a98345551f6"
+    },
+    "force-robustness/results.csv": {
+      "bytes": 75110,
+      "sha256": "6e18b744b10668a60d1b3bbe004559b6d9ab81406456114545fa5311320b2d11"
+    },
+    "figures/topology-aging-overview.png": {
+      "bytes": 952101,
+      "sha256": "9d0c823d278ccc92795e812746a61f2827077faf02c62a82cede02afe0f16f9f"
+    },
+    "figures/topology-aging-values.json": {
+      "bytes": 2965,
+      "sha256": "e3e044074d1ff9f9b0c926a23cc23d90fed42c1514938faea3a7e28efe6ae152"
+    },
+    "figures/topology-aging-overview.svg": {
+      "bytes": 58480,
+      "sha256": "05c17b0fc4cbd92658e07a60ac6204673d59479eb95e00bcfbc6beca8a1e8ec9"
+    },
+    "figures/benchmark.svg": {
+      "bytes": 9610,
+      "sha256": "ac72f272400c1d6008e18209dbfe433733965829beb9d1287f39492a024f9b19"
+    },
+    "poroelasticity/summary.json": {
+      "bytes": 11153,
+      "sha256": "e176e7214cbe68c9c719d356c2fdda5335cb16f656e841690ae356b5fbc3812f"
+    },
+    "poroelasticity/poro-versus-drag-motion.gif": {
+      "bytes": 10938626,
+      "sha256": "3b8c3422c8ec0bf23357752a689342f34536b07c9b94646d6286b0da4a13193b"
+    },
+    "poroelasticity/ui.js": {
+      "bytes": 5744,
+      "sha256": "e5474e5a542ed02621a3f8b6c44fb475b2ff5855592e84c85f8db7648c9f4b53"
+    },
+    "poroelasticity/index.html": {
+      "bytes": 7101,
+      "sha256": "15893bacd3b3ac624c65b5be5394a151f59e86fb0a87305d19f39cd6a0d67a28"
+    },
+    "poroelasticity/remote-poro-vs-drag.png": {
+      "bytes": 274056,
+      "sha256": "3763f19b555eb9dcc20e96c859077ecb90530163f89940dd173bcaf2cba77907"
+    },
+    "poroelasticity/poro-damage-change.gif": {
+      "bytes": 9027549,
+      "sha256": "7bf1dcd8740aa6ed9a8ce9965cc1ab27e426dc9dc44c6e23019c389eccb4fde5"
+    },
+    "poroelasticity/remote-poro-vs-drag.svg": {
+      "bytes": 139066,
+      "sha256": "9448aba455833668322d2a1f0312865f20585583a71de5511c6a049f18e60ea7"
+    },
+    "poroelasticity/results.json": {
+      "bytes": 4691390,
+      "sha256": "02d7f2d18996fd5220c0e66c726d6b6045e02f419d6f9938a4bc15380ddcfccb"
+    },
+    "poroelasticity/local-poro-vs-drag.svg": {
+      "bytes": 130602,
+      "sha256": "6c85b9968b3b3196db50e44265d63df4269db84f994687c2c58e04fdeaffc58a"
+    },
+    "poroelasticity/METHODS.md": {
+      "bytes": 6674,
+      "sha256": "50fd35b32f2f4da4f0beaf2923e32ac30f7e7f2d0cb6bb520d09df7c41b7785b"
+    },
+    "poroelasticity/damage-comparison.png": {
+      "bytes": 85614,
+      "sha256": "acf14a66716dc4dc23090254b60f0e165ba4169264e27366ce84ce64f98d34be"
+    },
+    "poroelasticity/data.js": {
+      "bytes": 858915,
+      "sha256": "81d5c6931a9ee095f1115a8cc493d5e79c6f37c494f7c4c2ed66febb09240f69"
+    },
+    "poroelasticity/validation.json": {
+      "bytes": 646,
+      "sha256": "179c78b3176309814638235c419166b2336f65f6a53499a08e527e1c1a9fba89"
+    },
+    "poroelasticity/style.css": {
+      "bytes": 1069,
+      "sha256": "86eff52d9e364031fe3f4601dba698d0a5680cd8d53505106a76474c7f3bc975"
+    },
+    "poroelasticity/comparisons.csv": {
+      "bytes": 211149,
+      "sha256": "811a4688e4758b696ba2ac3c0f06f656d6f9901801872109a5da350a6f82080b"
+    },
+    "poroelasticity/poro-damage-change-still.png": {
+      "bytes": 625591,
+      "sha256": "bfb7d25f28a02418aef0c39a0f3254320007e053c0b6736a9ff02514125eb62d"
+    },
+    "poroelasticity/poro-versus-drag-motion-still.png": {
+      "bytes": 688264,
+      "sha256": "a20d634eea2eff3394fd9d1cbcbb4089432e100a8c77b02759894a79ba394172"
+    },
+    "poroelasticity/local-poro-vs-drag.png": {
+      "bytes": 272599,
+      "sha256": "9c1ac2dd7053c9dd5221a0f82e9eb027220e1b4a029f29257d242133495f2cff"
+    },
+    "measured-3d/spatial-validation.jpg": {
+      "bytes": 101738,
+      "sha256": "7a73f71ceebb33e4ba7fb6530f2ae22af152af70b20324f1cb6fa37cb44bafcf"
+    },
+    "measured-3d/measured-3d-results.zip": {
+      "bytes": 2169094,
+      "sha256": "0c6db7a02c6c3d0dd44c389fe4e3402932a644da956c41def28740afec061c0b"
+    },
+    "measured-3d/index.html": {
+      "bytes": 11602,
+      "sha256": "ae0a68b39b086889399ba1e89dc06b4eede94ccd52686b133b1288fad42f4137"
+    },
+    "measured-3d/page.js": {
+      "bytes": 4381,
+      "sha256": "f619732c95760726c437b164140692895de73d400f1fe86a5e7abb909807823e"
+    },
+    "measured-3d/spatial-validation.svg": {
+      "bytes": 7893,
+      "sha256": "6b30d975fdba470d92976903024c4aaa2bdbceb876a71bad8546f4eb3665a164"
+    },
+    "measured-3d/README.md": {
+      "bytes": 456,
+      "sha256": "86fb50bc331a44c1552c89ae6501ae6dbe874cec19e626056c96d7d8debafe61"
+    },
+    "measured-3d/bulk-validation.jpg": {
+      "bytes": 85034,
+      "sha256": "cac2e3c77812e5db422f0f3fb8c89239d69f09f6fcad001e5cd4b6e8b9e8f5a4"
+    },
+    "measured-3d/measured-predicted-3d.gif": {
+      "bytes": 1601129,
+      "sha256": "3218422b274645a04a72fba31677c41f177e3ac4513e8023d5510734be6774dd"
+    },
+    "measured-3d/report-data.json": {
+      "bytes": 348886,
+      "sha256": "ce2ab1bbea3b21c7d8123a7df19b41ecd8e58e7255c0e63705792ab4606fc17c"
+    },
+    "measured-3d/bulk-validation.svg": {
+      "bytes": 9128,
+      "sha256": "a4f7587786a71570796eaf35dd289d25bbca8a3d7ffdb47c30f4ebaaf107e38c"
+    },
+    "microrheology/summary.json": {
+      "bytes": 30636,
+      "sha256": "60c4d8ae52ad234421da48f7b6e3dbb677434e60214cf29efea0679c5131ae52"
+    },
+    "microrheology/paired.csv": {
+      "bytes": 44396,
+      "sha256": "3fca3f038b0bd984cc73555d05f77c9bf396cbf5392c7685e7adaad9c4ec815c"
+    },
+    "microrheology/ui.js": {
+      "bytes": 4190,
+      "sha256": "210ac297aa35a24687509c06c376b9ecec4a129fb0bf7e5b547a24c606e1b50c"
+    },
+    "microrheology/index.html": {
+      "bytes": 5754,
+      "sha256": "c71c48d0645aad746c018280f26832f8e7f60f7c9201929c2b0fe041a39777aa"
+    },
+    "microrheology/oscillatory-response.gif": {
+      "bytes": 703646,
+      "sha256": "9bc4c60d5d17e90fd2d6009e9f676452c7175f5bca82e849f441bf1f56140655"
+    },
+    "microrheology/results.json": {
+      "bytes": 1415608,
+      "sha256": "d3f585754a17ec7f172296f735889d97704e193f2337017859172fb1f2e76775"
+    },
+    "microrheology/damage-induced-response.gif": {
+      "bytes": 343110,
+      "sha256": "5fb9c13254c44a934af13cc90f3c181ffe421e976a1e908f1e3b2ad1d7fd71ac"
+    },
+    "microrheology/local-compliance.png": {
+      "bytes": 165376,
+      "sha256": "a3098644f7222e87236e82dad40ef7d59f01e39fc1cdf94a821f5d888bd259b4"
+    },
+    "microrheology/METHODS.md": {
+      "bytes": 6812,
+      "sha256": "35bee81fdf48a90195601c5678312df770410966f42a7b49768990e6d081bbbd"
+    },
+    "microrheology/validation.json": {
+      "bytes": 773,
+      "sha256": "3b66940cf699fcb0eb683b6066222b4dd597ee17293b0b218614eda58a83b259"
+    },
+    "microrheology/animation-data.js": {
+      "bytes": 557764,
+      "sha256": "0ceca1a688e0f589eece0a13e3ad56e3a52af7f616e2dafd9d2d170934739969"
+    },
+    "microrheology/remote-response.png": {
+      "bytes": 167899,
+      "sha256": "21eaff158432ad536fcbcd5d07aec3f47100931663d6b13e82dedd9fc3ed0b4b"
+    },
+    "transitions/index.html": {
+      "bytes": 3285,
+      "sha256": "d4cb4375fba10d7471b1fd95e80805f81ca20483bcb92775cd56a6666cc788c3"
+    },
+    "transitions/transition-view.json": {
+      "bytes": 161643,
+      "sha256": "bbff7cd49b80db382bd56184db38cb1d40bcbb960e2a52f1f5495b8a89b120f2"
+    },
+    "transitions/style.css": {
+      "bytes": 3590,
+      "sha256": "318501f4a523746365c414dd50fbee654838d1a51beef6f6a58a86b2e928804e"
+    },
+    "transitions/app.js": {
+      "bytes": 6681,
+      "sha256": "7a1705e23b22ea878421c0a83a37e157d9980aacaf1066ff86439d25558ae82a"
+    },
+    "transitions/figures/02b-sliding-failure.png": {
+      "bytes": 81586,
+      "sha256": "b2507b5c7b0a4b7e78d0ea16e7f48f9fb45a0c988498861f3b2b3c4693c788be"
+    },
+    "transitions/figures/02-sliding-locking.png": {
+      "bytes": 97843,
+      "sha256": "74cfe7e7283569b72e961f3e4c2a078d2f9e1891aefc74a38627d25914a63a9f"
+    },
+    "transitions/figures/sliding-memory.gif": {
+      "bytes": 508514,
+      "sha256": "aac921634fdd7a5ceb5b8f5b89ff91d0ed78e3a78aff1b3f54a17af8c9d63730"
+    },
+    "transitions/figures/inclusion-contact.gif": {
+      "bytes": 438435,
+      "sha256": "98a56376417361cc05dd2a8e0193db50225cf88ebbe3dc9f58830e9f9bb5857e"
+    },
+    "transitions/figures/04-stiffening-and-damage.png": {
+      "bytes": 91641,
+      "sha256": "6d4a79f2c8620331d23ea07e1f91370d45950cdef78efb365fe2290300ec3aa3"
+    },
+    "transitions/figures/06-lox-feedback.png": {
+      "bytes": 71207,
+      "sha256": "588832dc5550d67449e72519bf1437261c360b30c9bffd2be06443de860d410a"
+    },
+    "transitions/figures/05-inclusion-compression.png": {
+      "bytes": 73837,
+      "sha256": "1919e60e1a5254d6dd428b15234800efe8db7cada097856332883629f099c534"
+    },
+    "transitions/figures/03-plastic-memory.png": {
+      "bytes": 48991,
+      "sha256": "c5bdbcd9bacd2dc66124b6992bc04a05f4c1b31b48686efc2828bd875a3dad68"
+    },
+    "transitions/figures/01-strain-rigidity.png": {
+      "bytes": 93941,
+      "sha256": "d673f495077a79606bdb13db62e267db1a4e1ebd89c021c54eed75af251b7513"
+    },
+    "transitions/figures/07-helix-coil.png": {
+      "bytes": 79256,
+      "sha256": "6f1da4a48ca691ab884de05a19db7d2db7dab988f65eb1845953ae2d740a3b64"
+    },
+    "data/replays.js": {
+      "bytes": 8683031,
+      "sha256": "d79bfe429b45474b730195341975214d92fabad5301d05e79b4241fb4ca64c46"
+    },
+    "data/topology-maps.js": {
+      "bytes": 21467,
+      "sha256": "b6c1d29eb189d79f70dd26577641771e3a5dfda1e80086bc0bbda691f14dba92"
+    },
+    "data/summary.csv": {
+      "bytes": 201413,
+      "sha256": "fc89f17a62500ae0a5871cff8d15e8cccf333a26b1422a6b504cf1170959426e"
+    },
+    "data/aging.json": {
+      "bytes": 623269,
+      "sha256": "79e0d3b057c1202e0d81e3571a4599b8c0bfeff05eabc65af32c9da5c75d2092"
+    },
+    "data/aging.csv": {
+      "bytes": 149638,
+      "sha256": "f3bae306a1afe0410ceaa415b4060da7c6328521477ae0b2d2bca87c78030b69"
+    },
+    "data/species-inputs.json": {
+      "bytes": 17859,
+      "sha256": "d1d3c373a90e36fd9135a1ca617d397756d6c7588460f48bca55540bd5f1cd91"
+    },
+    "data/results.json": {
+      "bytes": 824546,
+      "sha256": "b3c01f927ed40d9467f8a2fe599382a28d9bbcd5bfb6224629a6b6dad17e8f0f"
+    },
+    "data/directional-data.js": {
+      "bytes": 126583,
+      "sha256": "ad046dc2eb07c401f1599cc58fcf50025e0baefb47fa5b0872e91bdbf3c41228"
+    },
+    "data/benchmark.js": {
+      "bytes": 577593,
+      "sha256": "53e5785f3a3ef962a4c700e13c7c4aa688c3e58178afe9a764af2f03a84a97af"
+    },
+    "data/directional.csv": {
+      "bytes": 60148,
+      "sha256": "a94ed2a72deeaa1597b65f02b1192c9ed2fd8ed22b1922710110bdaf944d0a81"
+    },
+    "data/species-backbones.json": {
+      "bytes": 480950,
+      "sha256": "bc73e1479413e54a25677b0d9167ece91aad6429ca84660982163dc17c06a51b"
+    },
+    "data/density-data.js": {
+      "bytes": 2683343,
+      "sha256": "a6ec7e5eca2f107d4805bc21e1f3fd4c2bfbd79b364405dcb91bcdee8bc4ffb6"
+    },
+    "data/aging-data.js": {
+      "bytes": 458679,
+      "sha256": "ddc126b127e648a37f22131f594e9c73440f6d4524e0d8222ad783c449f1f95f"
+    },
+    "data/directional.json": {
+      "bytes": 171432,
+      "sha256": "09fbba2d6b49613b5e0104283bd5852fcfa0d746729093134fd591df49b6dddc"
+    },
+    "data/density.csv": {
+      "bytes": 2435966,
+      "sha256": "0aa0af9a8430fe350597ecede322dc9b604ccbcd9b78dc21962fc23c6669b837"
+    },
+    "data/density.json": {
+      "bytes": 15382266,
+      "sha256": "4ce2afe0bbd43bea9305f55fba988d78e9fa5f14a93cefaf8211acd4fce9fa20"
+    },
+    "data/species-data.js": {
+      "bytes": 292758,
+      "sha256": "5a2cc4110241d7ffde741b4610d7ffa287aef09ac7aff379dd6a7d41c18074c2"
+    },
+    "data/curves.csv": {
+      "bytes": 4637534,
+      "sha256": "be25548e5eab953bf8b569a31171e0d258e6cae591937efd37daf76a8d899ec2"
+    }
+  }
+}
